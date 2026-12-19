@@ -9,5 +9,3 @@ Signed builds of the server-guard desktop app, and the file it checks to stay sa
   security problem, with both signatures, in one file. It is valid for 7 days and signed again every
   other day. The app checks it at start and every 6 hours, and locks itself (showing only "update
   now") when it is too old, blocked, or has not been able to check for 3 days.
-
-Nothing here is written by hand: everything comes from the app's release and policy workflows.
